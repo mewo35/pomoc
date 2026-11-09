@@ -17,3 +17,4 @@ if float1 == 0:
 #int dělá jenom celá čísla
 #pané učiteli jestli tohle čtete tak fun fact: tohle byl můj první program v pythonu co jsem si dělala sama :3
 
+#idk jdu papat řízek
