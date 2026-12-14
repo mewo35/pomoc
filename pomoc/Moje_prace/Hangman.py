@@ -23,11 +23,17 @@ else:
         
     if guess.lower() in word:
             print("Správně! Slovo obsahuje toto písmeno.")
-    else:
-            print("Špatně! Slovo neobsahuje toto písmeno.")
     
-    if tries == 0:
-        print("Bohužel, vyčerpali jste všechny pokusy. Slovo bylo:", word)
+    elif guess.lower() not in word:
+            print("Špatně! Slovo neobsahuje toto písmeno.")
+            tries -= 1
 
-    if guess.lower() == word:
-        print("Gratuluji! Uhodl jste celé slovo!")
+    elif guess.lower() in word:
+            print("Správně! Slovo obsahuje toto písmeno.")
+            tries -= 1
+
+    elif guess.lower() == word:
+            print("Gratuluji! Uhodl jste celé slovo!")
+    else:
+            print("Špatně! Slovo bylo:", word)
+            
